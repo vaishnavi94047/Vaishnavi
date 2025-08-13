@@ -1,0 +1,47 @@
+3.Comparision operators
+
+* non single entity
+  
+num1 = 2
+num2 = 3
+
+== compare equals
+
+!= Not equals
+
+< greater     (2 < 3 |2 is less than 3), (3 > 2 |3 is greater than 2)
+
+> smaller
+
+
+4) Conditional operator
+
+concentation operation.>>>("____"+"____")
+
+wap nto add to numbers
+
+
+..............CONDITIONAL STATEMENTS/BLOCKS.............
+
+
+if(condtion) ..True/False
+{
+
+// if block executed when condition is true
+
+}
+
+else
+{
+//block executed 
+
+}
+
+
+
+
+
+
+
+
+
