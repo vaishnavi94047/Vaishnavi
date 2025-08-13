@@ -1,0 +1,108 @@
+Date- 16/05/2025
+
+       ----Java Testing----
+
+
+Written test in Notepad all answers should be DESCRIPTIVE (no one liners)
+
+Ques. First of all write a short introduction about yourself highlighting your family, education background, hobbies, technical skills and why you want to pursue your career in IT ( min 100 words )
+
+1. What is a compiler
+
+2. What are different types of projects we can create in Eclipse ? Explain how to create a new Maven project 
+
+3. What is a package ? Rules for naming a package ?
+
+4. What is a class and object ? Rules for naming a class
+
+5. Is main() a class or a function? 
+
+6. How to print any user value in java?
+
+7. Difference between print and println ?
+
+8. Write a program to print following sequence 
+
+******
+^^^^
+***
+^^
+*
+
+9. What is the shortcut for writing main() inside a class and System.out.println() ?
+
+10. Explain different types of data types with memory size?
+
+11. Write a program to add two numbers by declaring two instance variables one of type static & other non-static
+
+12. WAP to find remainder of two numbers after division?
+
+13. What is a data? 
+
+14. Difference between SDLC and Agile
+
+15. How to confirm JDK is successfully installed in your machine?
+
+16. What are the different java identifiers ? Rules for naming them
+
+17. What is a keyword?
+
+18. Explain the whole Agile Methodology?
+
+19. What is HTML and CSS difference?
+
+20. What are the advantages of V model?
+
+
+
+------------------------------------------------------------------------------------------------------
+
+
+OUTPUT  
+1. 
+class A
+{
+static int i;
+String j;
+public static void main()
+{
+ A a1=new A();
+ System.out.println(i);
+ System.out.println(j);
+
+}
+}
+
+-----------------------------------------------------------------------
+2. 
+
+class B
+{
+static float i;
+String j;
+public static void main()
+{
+ B a1=new B();
+ System.out.println(a1.i);
+ System.out.println(a1.j);
+
+}
+}
+
+-------------------------------------------------------------
+3. 
+class C
+{
+static char i;
+String j;
+
+public static void main()
+{
+ C c1=new C();
+ int k;
+ System.out.println(i);
+ System.out.println(j);
+ System.out.println(k);
+
+}
+}
